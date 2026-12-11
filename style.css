@@ -242,6 +242,36 @@ a:hover {
     margin-bottom: 10px;
 }
 
+/* Minimalist Social Icons pinned cleanly to bottom-right of the Overview Box */
+.social-links {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.social-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    background-color: #1f2c43;
+    border: 1px solid #3c5070;
+    color: #D5B893; /* Tan theme icon */
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.social-links a:hover {
+    background-color: #632024; /* Caput Mortuum maroon hover */
+    border-color: #D5B893;
+    color: #eef4fa;
+    transform: translateY(-2px);
+}
+
 footer {
     max-width: 780px;
     margin: 40px auto 20px;
