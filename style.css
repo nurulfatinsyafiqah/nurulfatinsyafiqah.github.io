@@ -1,4 +1,4 @@
-/* Dark Aquamarine Theme with Fading Beach Banner */
+/* Dark Navy, Slate & Maroon Theme with Fading Lake Banner */
 html {
     scroll-behavior: smooth;
 }
@@ -10,8 +10,8 @@ html {
 }
 
 body {
-    background-color: #0b1319;
-    color: #a3c4d8;
+    background-color: #182234; /* Deep dark-mode base derived from Space Cadet */
+    color: #c9d6e5; /* Soft light-blue body text for easy reading */
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     line-height: 1.7;
     padding: 0 16px;
@@ -28,7 +28,7 @@ body {
     height: 480px;
     z-index: 0;
     pointer-events: none;
-    opacity: 0.45;
+    opacity: 0.42;
     -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 25%, rgba(0, 0, 0, 0) 100%);
     mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 25%, rgba(0, 0, 0, 0) 100%);
 }
@@ -46,7 +46,7 @@ header {
     padding: 20px 0;
     position: sticky;
     top: 0;
-    background-color: rgba(11, 19, 25, 0.85);
+    background-color: rgba(24, 34, 52, 0.88);
     backdrop-filter: blur(6px);
     z-index: 100;
 }
@@ -59,15 +59,15 @@ nav {
 }
 
 nav a {
-    color: #70a4c4;
+    color: #9bb0c7;
     text-decoration: none;
     font-size: 0.9rem;
     transition: color 0.2s ease, border-bottom 0.2s ease;
 }
 
 nav a:hover, nav a.active {
-    color: #7fffd4;
-    border-bottom: 1px solid #7fffd4;
+    color: #D5B893; /* Tan highlight */
+    border-bottom: 1px solid #D5B893;
 }
 
 main {
@@ -111,51 +111,51 @@ section {
     height: 260px;
     border-radius: 16px;
     object-fit: cover;
-    border: 2px solid #48d1cc;
-    box-shadow: 0 0 12px rgba(127, 255, 212, 0.25);
+    border: 2px solid #8c3b40; /* Softened Caput Mortuum maroon border */
+    box-shadow: 0 8px 24px rgba(99, 32, 36, 0.35);
 }
 
 h1 {
-    color: #e0f7fa;
+    color: #eef4fa;
     font-size: 2rem;
     font-weight: 700;
     letter-spacing: -0.5px;
 }
 
 .subtitle {
-    color: #76c7c0;
+    color: #9bb0c7; /* Lightened Slate Gray */
     font-size: 1rem;
     margin-top: 4px;
 }
 
 .intro-text {
     font-size: 0.95rem;
-    color: #b2ebf2;
+    color: #d6e2ef;
     margin-top: 14px;
     margin-bottom: 20px;
 }
 
 h2 {
-    color: #7fffd4;
+    color: #D5B893; /* Tan section headings */
     font-size: 1.3rem;
     margin-bottom: 20px;
-    border-bottom: 1px solid #1a3240;
+    border-bottom: 1px solid #3a4d6b;
     padding-bottom: 8px;
 }
 
 a {
-    color: #90caf9;
+    color: #D5B893;
     text-decoration: underline;
 }
 
 a:hover {
-    color: #7fffd4;
+    color: #eef4fa;
 }
 
 /* Tree Structure Navigation Box */
 .tree-nav {
-    background: #0e1921;
-    border: 1px dashed #1d3444;
+    background: #1f2c43;
+    border: 1px dashed #617891; /* Slate Gray dashed border */
     border-radius: 8px;
     padding: 16px 20px;
     margin-bottom: 24px;
@@ -163,7 +163,7 @@ a:hover {
 
 .tree-head {
     font-size: 0.85rem;
-    color: #76c7c0;
+    color: #D5B893;
     margin-bottom: 10px;
 }
 
@@ -174,7 +174,7 @@ a:hover {
 }
 
 .tree-item {
-    color: #a3c4d8;
+    color: #c9d6e5;
     text-decoration: none;
     font-size: 0.95rem;
     transition: all 0.2s ease;
@@ -182,14 +182,15 @@ a:hover {
 }
 
 .tree-item:hover {
-    color: #7fffd4;
+    color: #D5B893;
     transform: translateX(4px);
 }
 
-/* Artifact Cards */
+/* Artifact Cards (Space Cadet base) */
 .artifact-card {
-    background: #111e26;
-    border: 1px solid #1d3444;
+    background: #25344F; /* Space Cadet */
+    border: 1px solid #3c5070;
+    border-left: 4px solid #632024; /* Caput Mortuum maroon accent bar */
     border-radius: 8px;
     padding: 20px;
     margin-bottom: 16px;
@@ -197,33 +198,40 @@ a:hover {
 }
 
 .artifact-card h3 {
-    color: #e0f7fa;
+    color: #eef4fa;
     font-size: 1.1rem;
     margin-bottom: 8px;
 }
 
 .artifact-desc {
     font-size: 0.95rem;
+    color: #c9d6e5;
     margin-bottom: 12px;
 }
 
 .reflection-box {
     margin-top: 14px;
     padding-top: 12px;
-    border-top: 1px dashed #1d3444;
+    border-top: 1px dashed #617891;
 }
 
 .reflection-box h4 {
-    color: #4dd0e1;
+    color: #D5B893;
     font-size: 0.9rem;
     margin-bottom: 4px;
 }
 
 .details-box {
-    background: #111e26;
-    border: 1px solid #1d3444;
+    background: #25344F; /* Space Cadet */
+    border: 1px solid #3c5070;
+    border-left: 4px solid #632024; /* Caput Mortuum maroon accent bar */
     border-radius: 8px;
     padding: 20px;
+}
+
+.details-box h3 {
+    color: #D5B893;
+    margin-bottom: 10px;
 }
 
 footer {
@@ -231,8 +239,8 @@ footer {
     margin: 40px auto 20px;
     text-align: center;
     font-size: 0.85rem;
-    color: #4a6c82;
-    border-top: 1px solid #1a3240;
+    color: #617891; /* Slate Gray */
+    border-top: 1px solid #2e405e;
     padding-top: 20px;
     position: relative;
     z-index: 1;
