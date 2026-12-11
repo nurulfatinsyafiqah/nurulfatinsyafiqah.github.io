@@ -19,69 +19,32 @@ body {
     position: relative;
 }
 
-/* Top Banner: full at the top of the page, scrolls away & dissolves into the dark navy background */
+/* Full-Screen Fixed Lake Background with Scroll-Driven Navy Veil */
 .beach-banner {
-    position: absolute;
+    position: fixed;
     top: 0;
     left: 0;
-    width: 100%;
-    height: 620px;
+    width: 100vw;
+    height: 100vh;
     z-index: 0;
     pointer-events: none;
-    opacity: 0.65;
-    -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 35%, rgba(0, 0, 0, 0) 100%);
-    mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 35%, rgba(0, 0, 0, 0) 100%);
 }
 
 .beach-img {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: center top;
+    object-position: center;
 }
 
-header {
-    max-width: 780px;
-    margin: 14px auto 0;
-    padding: 16px 20px;
-    position: sticky;
-    top: 14px;
-    background-color: rgba(37, 52, 79, 0.88); /* Space Cadet tint */
-    border: 1px solid #3c5070;
-    border-radius: 12px; /* Rounded corners matching your cards */
-    backdrop-filter: blur(8px);
-    z-index: 100;
-}
-
-nav {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 16px;
-    justify-content: center;
-}
-
-nav a {
-    color: #9bb0c7;
-    text-decoration: none;
-    font-size: 0.9rem;
-    transition: color 0.2s ease, border-bottom 0.2s ease;
-}
-
-nav a:hover, nav a.active {
-    color: #D5B893; /* Tan highlight */
-    border-bottom: 1px solid #D5B893;
-}
-
-main {
-    max-width: 780px;
-    margin: 0 auto 60px;
-    position: relative;
-    z-index: 1;
-}
-
-section {
-    margin-bottom: 56px;
-    scroll-margin-top: 90px;
+/* Dark navy tint layer that starts subtle at the top and becomes solid #182234 as you scroll */
+.beach-banner::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: #182234;
+    opacity: var(--bg-fade, 0.35); /* 0.35 at top keeps hero text readable; JS increases to 1 on scroll */
+    transition: opacity 0.08s linear;
 }
 
 /* Two-Column Hero Split (About Me Left | Photo Right) */
