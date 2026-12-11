@@ -211,6 +211,16 @@ a:hover {
     margin-bottom: 8px;
 }
 
+.card-title-link {
+    color: #eef4fa;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.card-title-link:hover {
+    color: #D5B893;
+}
+
 .artifact-desc {
     font-size: 0.95rem;
     color: #c9d6e5;
