@@ -19,18 +19,18 @@ body {
     position: relative;
 }
 
-/* Top Banner that stays behind content and fades smoothly into the background */
+/* Top Banner: full at the top of the page, scrolls away & dissolves into the dark navy background */
 .beach-banner {
-    position: fixed;
+    position: absolute;
     top: 0;
     left: 0;
     width: 100%;
-    height: 480px;
+    height: 620px;
     z-index: 0;
     pointer-events: none;
-    opacity: 0.42;
-    -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 25%, rgba(0, 0, 0, 0) 100%);
-    mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 25%, rgba(0, 0, 0, 0) 100%);
+    opacity: 0.65;
+    -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 35%, rgba(0, 0, 0, 0) 100%);
+    mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 35%, rgba(0, 0, 0, 0) 100%);
 }
 
 .beach-img {
@@ -42,12 +42,14 @@ body {
 
 header {
     max-width: 780px;
-    margin: 0 auto;
-    padding: 20px 0;
+    margin: 14px auto 0;
+    padding: 16px 20px;
     position: sticky;
-    top: 0;
-    background-color: rgba(24, 34, 52, 0.88);
-    backdrop-filter: blur(6px);
+    top: 14px;
+    background-color: rgba(37, 52, 79, 0.88); /* Space Cadet tint */
+    border: 1px solid #3c5070;
+    border-radius: 12px; /* Rounded corners matching your cards */
+    backdrop-filter: blur(8px);
     z-index: 100;
 }
 
