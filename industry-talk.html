@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Industry Talk — Nurul Fatin Syafiqah</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Same Full-Screen Background Image -->
+    <div class="beach-banner">
+        <img src="images/beach.jpg" alt="Background Image" class="beach-img">
+    </div>
+
+    <header>
+        <nav>
+            <a href="index.html#home">Profile</a>
+            <a href="index.html#journey">Learning Journey</a>
+            <a href="index.html#artifacts" class="active">Assignments</a>
+            <a href="index.html#summary">Course Summary</a>
+            <a href="index.html#acknowledgements">Sources & Acknowledgements</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <p style="margin-bottom: 16px;"><a href="index.html#artifacts">&larr; Back to Home</a></p>
+            <h2>Industry Talk</h2>
+
+            <article class="artifact-card">
+                <h3>Talk Overview & Key Takeaways</h3>
+                <p class="artifact-desc">
+                    Add your full notes, speaker details, event poster, and key takeaways from the SCST1133 Industry Talk here.
+                </p>
+
+                <div class="reflection-box">
+                    <h4>Detailed Reflection</h4>
+                    <p>
+                        Write your full reflection on how the speaker's industry experience connects to real-world data engineering pipelines and your future career path.
+                    </p>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Nurul Fatin Syafiqah &bull; SCST1133 Data Engineering Ecosystem</p>
+    </footer>
+
+    <script>
+        window.addEventListener('scroll', () => {
+            const scrollProgress = Math.min(window.scrollY / 700, 1);
+            const fadeOpacity = 0.35 + (scrollProgress * 0.65);
+            document.documentElement.style.setProperty('--bg-fade', fadeOpacity);
+        });
+    </script>
+</body>
+</html>
