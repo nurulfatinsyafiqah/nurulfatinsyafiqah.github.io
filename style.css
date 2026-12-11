@@ -1,4 +1,4 @@
-/* Dark Aquamarine Theme with Beach Banner & Foreground Floating Fish */
+/* Dark Aquamarine Theme with Fading Beach Banner */
 html {
     scroll-behavior: smooth;
 }
@@ -12,85 +12,32 @@ html {
 body {
     background-color: #0b1319;
     color: #a3c4d8;
-    font-family: 'Courier New', Courier, monospace, monospace;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
     line-height: 1.7;
     padding: 0 16px;
     overflow-x: hidden;
+    position: relative;
 }
 
-/* Floating Fish Overlay Styling */
-.fish-container {
+/* Top Banner that stays behind content and fades smoothly into the background */
+.beach-banner {
     position: fixed;
     top: 0;
     left: 0;
-    width: 100vw;
-    height: 100vh;
-    pointer-events: none; /* Allows scrolling & clicking right through the fish */
-    z-index: 999;
-}
-
-.floating-fish {
-    position: absolute;
-    opacity: 0.85;
-    filter: drop-shadow(0px 2px 4px rgba(0, 0, 0, 0.4));
-}
-
-/* Swimming Animations */
-.fish-1 {
-    width: 55px;
-    top: 25%;
-    left: -60px;
-    animation: swimRight 22s linear infinite;
-}
-
-.fish-2 {
-    width: 65px;
-    top: 60%;
-    right: -70px;
-    animation: swimLeft 28s linear infinite 4s;
-}
-
-.fish-3 {
-    width: 45px;
-    top: 80%;
-    left: -50px;
-    animation: swimRight 18s linear infinite 9s;
-}
-
-.fish-4 {
-    width: 30px;
-    top: 40%;
-    right: -40px;
-    animation: swimLeft 15s linear infinite 2s;
-}
-
-@keyframes swimRight {
-    0% { transform: translateX(0) translateY(0) rotate(0deg); }
-    50% { transform: translateX(55vw) translateY(-25px) rotate(3deg); }
-    100% { transform: translateX(110vw) translateY(0) rotate(-2deg); }
-}
-
-@keyframes swimLeft {
-    0% { transform: translateX(0) translateY(0) scaleX(-1) rotate(0deg); }
-    50% { transform: translateX(-55vw) translateY(20px) scaleX(-1) rotate(-3deg); }
-    100% { transform: translateX(-110vw) translateY(0) scaleX(-1) rotate(2deg); }
-}
-
-/* Beach Wave Banner */
-.beach-banner {
     width: 100%;
-    height: 180px;
-    border-radius: 10px 10px 0 0;
-    overflow: hidden;
-    margin-bottom: 24px;
-    border: 1px solid #1d3444;
+    height: 480px;
+    z-index: 0;
+    pointer-events: none;
+    opacity: 0.45;
+    -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 25%, rgba(0, 0, 0, 0) 100%);
+    mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 25%, rgba(0, 0, 0, 0) 100%);
 }
 
 .beach-img {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: top center;
+    object-position: center top;
 }
 
 header {
@@ -99,7 +46,7 @@ header {
     padding: 20px 0;
     position: sticky;
     top: 0;
-    background-color: rgba(11, 19, 25, 0.92);
+    background-color: rgba(11, 19, 25, 0.85);
     backdrop-filter: blur(6px);
     z-index: 100;
 }
@@ -126,6 +73,8 @@ nav a:hover, nav a.active {
 main {
     max-width: 780px;
     margin: 0 auto 60px;
+    position: relative;
+    z-index: 1;
 }
 
 section {
@@ -133,18 +82,34 @@ section {
     scroll-margin-top: 90px;
 }
 
-/* Header Avatar + Name */
-.profile-header {
+/* Two-Column Hero Split (About Me Left | Photo Right) */
+.hero-split {
     display: flex;
     align-items: center;
-    gap: 24px;
-    margin-bottom: 24px;
+    justify-content: space-between;
+    gap: 40px;
+    margin: 24px 0;
+}
+
+.hero-left {
+    flex: 1;
+}
+
+.hero-right {
+    flex-shrink: 0;
+}
+
+/* Keep the official UTM FC logo undistorted */
+.utm-logo {
+    max-height: 55px;
+    width: auto;
+    margin-bottom: 14px;
 }
 
 .profile-pic {
-    width: 90px;
-    height: 90px;
-    border-radius: 50%;
+    width: 220px;
+    height: 260px;
+    border-radius: 16px;
     object-fit: cover;
     border: 2px solid #48d1cc;
     box-shadow: 0 0 12px rgba(127, 255, 212, 0.25);
@@ -152,20 +117,21 @@ section {
 
 h1 {
     color: #e0f7fa;
-    font-size: 2.2rem;
+    font-size: 2rem;
     font-weight: 700;
     letter-spacing: -0.5px;
 }
 
 .subtitle {
     color: #76c7c0;
-    font-size: 1.05rem;
+    font-size: 1rem;
     margin-top: 4px;
 }
 
 .intro-text {
-    font-size: 1rem;
+    font-size: 0.95rem;
     color: #b2ebf2;
+    margin-top: 14px;
     margin-bottom: 20px;
 }
 
@@ -268,4 +234,14 @@ footer {
     color: #4a6c82;
     border-top: 1px solid #1a3240;
     padding-top: 20px;
+    position: relative;
+    z-index: 1;
+}
+
+/* Stack Hero cleanly on mobile screens */
+@media (max-width: 768px) {
+    .hero-split {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
 }
