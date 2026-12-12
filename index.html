@@ -180,6 +180,36 @@
         modal.addEventListener('click', (e) => {
             if (e.target === modal) modal.classList.remove('open');
         });
+
+        // Auto-update active navbar link while scrolling or clicking sections
+        const sections = document.querySelectorAll('main section[id]');
+        const navLinks = document.querySelectorAll('header nav a');
+
+        function updateActiveNav() {
+            let currentId = 'home';
+            const scrollPos = window.scrollY + 150; // Offset below sticky header
+
+            sections.forEach(sec => {
+                if (scrollPos >= sec.offsetTop) {
+                    currentId = sec.getAttribute('id');
+                }
+            });
+
+            // Highlight the final section when scrolled all the way to the bottom
+            if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 10) {
+                currentId = sections[sections.length - 1].getAttribute('id');
+            }
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${currentId}`) {
+                    link.classList.add('active');
+                }
+            });
+        }
+
+        window.addEventListener('scroll', updateActiveNav);
+        window.addEventListener('load', updateActiveNav);
     </script>
    
 </body>
