@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>COVID-19 Open Data Case Study — Nurul Fatin Syafiqah</title>
+    <title>Malaysia's COVID-19 Open Data Case Study — Nurul Fatin Syafiqah</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -33,40 +33,48 @@
     <main>
         <section>
             <p style="margin-bottom: 16px;"><a href="index.html#artifacts">&larr; Back to Homepage</a></p>
-            <h2>Topic 3: Introduction to Data Engineering — COVID-19 Open Data Case Study</h2>
+            <h2>Topic 3: Introduction to Data Engineering — Malaysia’s COVID-19 Open Data (KKM)</h2>
 
             <article class="artifact-card">
-                <h3>Case Study Overview & Pipeline Insights</h3>
+                <h3>Case Study Context & Data Source</h3>
                 <p class="artifact-desc">
-                    An exploratory case study examining open-source COVID-19 datasets, focusing on data ingestion, schema standardization, handling missing values, and transforming raw public health records into reliable analytical outputs.
+                    This case study analyzes the public data engineering pipeline maintained by the <strong>Ministry of Health Malaysia (KKM)</strong> via its open GitHub repository (<code>MoH-Malaysia/covid19-public</code>), launched in July 2021 (with vaccination records dating back to June 2021)[cite: 6]. Rather than relying solely on static visual dashboards, KKM published structured, version-controlled CSV datasets so researchers, developers, and the public could inspect and build upon national health metrics directly[cite: 5, 6].
                 </p>
 
-                <!-- Two Image Placeholder Boxes (Replace src paths when ready) -->
-                <div class="image-grid">
+                <!-- Key Case Study Focus Areas -->
+                <div class="case-questions">
+                    <h4>Core Analytical Questions Explored:</h4>
+                    <ul>
+                        <li><strong>Five-Stage Lifecycle Map:</strong> Tracing specific processes across generation, ingestion, storage, transformation, and serving[cite: 5].</li>
+                        <li><strong>Six Undercurrents:</strong> Identifying pipeline requirements for security, data management, DataOps, data architecture, orchestration, and software engineering[cite: 5].</li>
+                        <li><strong>Open CSVs vs. Dashboards:</strong> Evaluating why publishing raw CSV files on GitHub provides reproducibility, programmatic access, and transparency beyond a standalone web dashboard[cite: 5].</li>
+                        <li><strong>Privacy & De-identification:</strong> Assessing re-identification risks in MySejahtera check-in derivatives and the limits of anonymization[cite: 5].</li>
+                        <li><strong>Git Commit History as Proof:</strong> Demonstrating how daily automated commits serve as verifiable evidence of a repeatable production pipeline[cite: 5].</li>
+                    </ul>
+                </div>
+
+                <!-- Single Image Box (Replace src path when ready) -->
+                <div class="single-image-wrap">
                     <div class="image-box">
-                        <img src="images/covid-case-1.jpg" alt="COVID-19 Data Pipeline or Chart 1">
-                        <span class="image-caption">Dataset Architecture / Visual 1</span>
-                    </div>
-                    <div class="image-box">
-                        <img src="images/covid-case-2.jpg" alt="COVID-19 Data Analysis or Visual 2">
-                        <span class="image-caption">Data Cleaning & Insights / Visual 2</span>
+                        <img src="images/covid-case-1.jpg" alt="Malaysia COVID-19 Open Data Lifecycle Map">
+                        <span class="image-caption">KKM COVID-19 Open Data Pipeline & Five-Stage Lifecycle Overview[cite: 5, 6]</span>
                     </div>
                 </div>
 
                 <div class="reflection-box">
                     <h4>Reflection</h4>
                     <p>
-                        Write your reflection here on what you learned about real-world open data quality, preprocessing challenges, and how structured data engineering workflows turn messy raw records into actionable insights.
+                        Analyzing KKM’s open GitHub repository showed how real-world public health data engineering balances transparency, automation, and privacy. Mapping the five-stage lifecycle alongside the six undercurrents highlighted why open CSV distribution, strict de-identification of MySejahtera check-in data, and consistent daily commits are essential for building public trust and reproducible analytics[cite: 5, 6].
                     </p>
                 </div>
 
-                <!-- Optional GitHub Button Link (Update href with your report/repo link) -->
+                <!-- GitHub Report Button Link (Bottom-Right) -->
                 <div class="social-links" style="margin-top: 18px;">
-                    <a href="https://github.com/nurulfatinsyafiqah/S04-G9_Assessments" target="_blank" rel="noopener noreferrer" class="github-btn" title="View Case Study on GitHub">
+                    <a href="https://github.com/nurulfatinsyafiqah/S04-G9_Assessments/blob/main/S04-G9_Topic3_COVID-19_open_data.pdf" target="_blank" rel="noopener noreferrer" class="github-btn" title="View COVID-19 Case Study Report on GitHub">
                         <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
                             <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
                         </svg>
-                        <span>View Case Study on GitHub</span>
+                        <span>View Case Study Report (PDF)</span>
                     </a>
                 </div>
             </article>
@@ -76,6 +84,5 @@
     <footer>
         <p>&copy; 2026 Nurul Fatin Syafiqah &bull; SCST1133 Data Engineering Ecosystem</p>
     </footer>
-
 </body>
 </html>
