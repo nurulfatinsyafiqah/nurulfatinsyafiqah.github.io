@@ -147,6 +147,40 @@
     <footer>
         <p>&copy; 2026 Nurul Fatin Syafiqah &bull; SCST1133 Data Engineering Ecosystem</p>
     </footer>
+    <!-- Lightbox Modal for Click-to-Enlarge + 3D Mouse Tilt -->
+    <div class="img-modal" id="imgModal">
+        <img src="" alt="Enlarged Preview" id="modalImg">
+    </div>
+
+    <script>
+        const modal = document.getElementById('imgModal');
+        const modalImg = document.getElementById('modalImg');
+
+        document.querySelectorAll('.profile-pic, .image-box img').forEach(img => {
+            img.addEventListener('click', () => {
+                modalImg.src = img.src;
+                modalImg.style.transform = 'rotateX(0deg) rotateY(0deg)';
+                modal.classList.add('open');
+            });
+        });
+
+        // 3D card tilt following the mouse while enlarged
+        modalImg.addEventListener('mousemove', (e) => {
+            const rect = modalImg.getBoundingClientRect();
+            const x = (e.clientX - rect.left) / rect.width - 0.5;
+            const y = (e.clientY - rect.top) / rect.height - 0.5;
+            modalImg.style.transform = `rotateY(${x * 18}deg) rotateX(${-y * 18}deg) scale(1.02)`;
+        });
+
+        modalImg.addEventListener('mouseleave', () => {
+            modalImg.style.transform = 'rotateX(0deg) rotateY(0deg) scale(1)';
+        });
+
+        // Click anywhere outside the image to close
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) modal.classList.remove('open');
+        });
+    </script>
    
 </body>
 </html>
