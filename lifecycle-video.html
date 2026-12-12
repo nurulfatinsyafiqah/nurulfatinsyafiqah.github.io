@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Engineering Lifecycle Video — Nurul Fatin Syafiqah</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Same Full-Screen Background Image -->
+    <div class="beach-banner">
+        <img src="images/beach.jpg" alt="Background Image" class="beach-img">
+    </div>
+
+    <header>
+        <nav>
+            <a href="index.html#home">Profile</a>
+            <a href="index.html#journey">Learning Journey</a>
+            <a href="index.html#artifacts" class="active">Assignments</a>
+            <a href="index.html#summary">Course Summary</a>
+            <a href="index.html#acknowledgements">Sources & Acknowledgements</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <p style="margin-bottom: 16px;"><a href="index.html#artifacts">&larr; Back to Homepage</a></p>
+            <h2>Data Engineering Lifecycle Video</h2>
+
+            <article class="artifact-card">
+                <h3>Architectural Walkthrough & Storyboard</h3>
+                <p class="artifact-desc">
+                    A visual walkthrough of the end-to-end Data Engineering Lifecycle—covering data generation, ingestion, storage, transformation, and serving for downstream analytics and machine learning.
+                </p>
+
+                <!-- Two Image Placeholder Boxes (Replace src paths when ready) -->
+                <div class="image-grid">
+                    <div class="image-box">
+                        <img src="images/lifecycle-1.jpg" alt="Lifecycle Video Thumbnail or Slide 1">
+                        <span class="image-caption">Video Thumbnail / Lifecycle Diagram</span>
+                    </div>
+                    <div class="image-box">
+                        <img src="images/lifecycle-2.jpg" alt="Lifecycle Storyboard or Slide 2">
+                        <span class="image-caption">Storyboard / Architecture Breakdown</span>
+                    </div>
+                </div>
+
+                <div class="reflection-box">
+                    <h4>Reflection</h4>
+                    <p>
+                        Write your reflection here on how designing and explaining each stage of the data lifecycle deepened your understanding of ingestion strategies, storage formats, and transformation pipelines.
+                    </p>
+                </div>
+
+                <!-- Video / GitHub Repository Button Link -->
+                <div class="social-links" style="margin-top: 18px;">
+                    <a href="https://github.com/nurulfatinsyafiqah/S04-G9_Assessments" target="_blank" rel="noopener noreferrer" class="github-btn" title="Watch Video / View Materials">
+                        <span>Watch Video / View Materials &rarr;</span>
+                    </a>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Nurul Fatin Syafiqah &bull; SCST1133 Data Engineering Ecosystem</p>
+    </footer>
+
+    <script>
+        window.addEventListener('scroll', () => {
+            const scrollProgress = Math.min(window.scrollY / 700, 1);
+            const fadeOpacity = 0.35 + (scrollProgress * 0.65);
+            document.documentElement.style.setProperty('--bg-fade', fadeOpacity);
+        });
+    </script>
+</body>
+</html>
