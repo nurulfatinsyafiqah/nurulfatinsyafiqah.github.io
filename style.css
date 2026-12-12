@@ -639,3 +639,8 @@ footer {
     margin-bottom: 20px !important;
     border-radius: 10px !important;
 }
+/* Keep jump-to-section targets from hiding behind the sticky top header */
+section,
+.artifact-card {
+    scroll-margin-top: 90px;
+}
