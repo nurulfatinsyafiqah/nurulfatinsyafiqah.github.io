@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Data Engineering Lifecycle Video — Nurul Fatin Syafiqah</title>
+    <title>Data Engineering Lifecycle Video (TikTok) — Nurul Fatin Syafiqah</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -20,7 +20,7 @@
         </div>
     </div>
 
-<header>
+    <header>
         <div class="header-inner">
             <a href="index.html#home" class="header-logo">
                 <img src="images/utm-fc-logo.png" alt="UTM Faculty of Computing Logo" class="utm-logo">
@@ -38,80 +38,37 @@
     <main>
         <section>
             <p style="margin-bottom: 16px;"><a href="index.html#artifacts">&larr; Back to Homepage</a></p>
-            <h2>Data Engineering Lifecycle Video</h2>
+            <h2>Data Engineering Lifecycle Video — TikTok: The “For You” Feed &amp; User-Interaction Data</h2>
 
             <article class="artifact-card">
-                <h3>Architectural Walkthrough & Storyboard</h3>
+                <h3>Overview &amp; Lifecycle Breakdown</h3>
                 <p class="artifact-desc">
-                    A visual walkthrough of the end-to-end Data Engineering Lifecycle—covering data generation, ingestion, storage, transformation, and serving for downstream analytics and machine learning.
+                    In this group presentation, we trace how real-time user-interaction data powers <strong>TikTok’s “For You” recommendation feed</strong> across the end-to-end data engineering lifecycle—from initial event capture to personalized content delivery. The video breaks down all <strong>five core lifecycle stages</strong> (<em>1 &bull; Generation, 2 &bull; Storage, 3 &bull; Ingestion, 4 &bull; Transformation, and 5 &bull; Serving</em>) alongside three key supporting <strong>undercurrents</strong>: <strong>Security</strong>, <strong>Data Management</strong>, and <strong>Orchestration</strong>.
                 </p>
 
-                <!-- Two Image Placeholder Boxes (Replace src paths when ready) -->
-                <div class="image-grid">
-                    <div class="image-box">
-                        <img src="images/lifecycle-1.jpg" alt="Lifecycle Video Thumbnail or Slide 1">
-                        <span class="image-caption">Video Thumbnail / Lifecycle Diagram</span>
-                    </div>
-                    <div class="image-box">
-                        <img src="images/lifecycle-2.jpg" alt="Lifecycle Storyboard or Slide 2">
-                        <span class="image-caption">Storyboard / Architecture Breakdown</span>
-                    </div>
+                <!-- Embedded YouTube Video Player (Watch Directly on Page) -->
+                <div class="video-embed-wrap">
+                    <iframe 
+                        src="https://www.youtube.com/embed/CTgfBVZlPh0" 
+                        title="TikTok Data Engineering Lifecycle Video" 
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                        allowfullscreen>
+                    </iframe>
                 </div>
 
+                <!-- YouTube Button Link (Right Below Video) -->
+                <div class="social-links" style="margin-top: 14px; margin-bottom: 22px;">
+                    <a href="https://youtu.be/CTgfBVZlPh0?si=jnlg1gYMQC4ENagG" target="_blank" rel="noopener noreferrer" class="github-btn" title="Watch on YouTube">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                            <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                        </svg>
+                        <span>View full video and description</span>
+                    </a>
+                </div>
+
+                <!-- Reflection at the Bottom -->
                 <div class="reflection-box">
                     <h4>Reflection</h4>
                     <p>
-                        Write your reflection here on how designing and explaining each stage of the data lifecycle deepened your understanding of ingestion strategies, storage formats, and transformation pipelines.
-                    </p>
-                </div>
-
-                <!-- Video / GitHub Repository Button Link -->
-                <div class="social-links" style="margin-top: 18px;">
-                    <a href="https://github.com/nurulfatinsyafiqah/S04-G9_Assessments" target="_blank" rel="noopener noreferrer" class="github-btn" title="Watch Video / View Materials">
-                        <span>Watch Video / View Materials &rarr;</span>
-                    </a>
-                </div>
-            </article>
-        </section>
-    </main>
-
-    <footer>
-        <p>&copy; 2026 Nurul Fatin Syafiqah &bull; SCST1133 Data Engineering Ecosystem</p>
-    </footer>
-<!-- Lightbox Modal for Click-to-Enlarge + 3D Mouse Tilt -->
-    <div class="img-modal" id="imgModal">
-        <img src="" alt="Enlarged Preview" id="modalImg">
-    </div>
-
-    <script>
-        const modal = document.getElementById('imgModal');
-        const modalImg = document.getElementById('modalImg');
-
-        document.querySelectorAll('.profile-pic, .image-box img').forEach(img => {
-            img.addEventListener('click', () => {
-                modalImg.src = img.src;
-                modalImg.style.transform = 'rotateX(0deg) rotateY(0deg)';
-                modal.classList.add('open');
-            });
-        });
-
-        // 3D card tilt following the mouse while enlarged
-        modalImg.addEventListener('mousemove', (e) => {
-            const rect = modalImg.getBoundingClientRect();
-            const x = (e.clientX - rect.left) / rect.width - 0.5;
-            const y = (e.clientY - rect.top) / rect.height - 0.5;
-            modalImg.style.transform = `rotateY(${x * 18}deg) rotateX(${-y * 18}deg) scale(1.02)`;
-        });
-
-        modalImg.addEventListener('mouseleave', () => {
-            modalImg.style.transform = 'rotateX(0deg) rotateY(0deg) scale(1)';
-        });
-
-        // Click anywhere outside the image to close
-        modal.addEventListener('click', (e) => {
-            if (e.target === modal) modal.classList.remove('open');
-        });
-    </script>
-    
-</body>
-</html>
+                        Mapping TikTok’s “For You” recommendation engine
