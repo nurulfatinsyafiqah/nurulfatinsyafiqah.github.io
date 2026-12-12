@@ -10,13 +10,18 @@ html {
 }
 
 body {
-    background-color: #182234; /* Deep dark-mode base derived from Space Cadet */
-    color: #c9d6e5; /* Soft light-blue body text for easy reading */
+    background-color: #182234;
+    color: #c9d6e5;
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     line-height: 1.7;
-    padding: 0 16px;
+    padding: 0; /* Full edge-to-edge width */
     overflow-x: hidden;
     position: relative;
+}
+
+main, footer {
+    padding-left: 20px;
+    padding-right: 20px;
 }
 
 /* Full-Screen Fixed Lake Background with Subtle Readability Tint & Shooting Stars */
@@ -105,23 +110,37 @@ body {
 }
 
 header {
-    max-width: 980px;
-    margin: 14px auto 0;
-    padding: 16px 20px;
+    width: 100%;
     position: sticky;
-    top: 14px;
-    background-color: rgba(37, 52, 79, 0.88);
-    border: 1px solid #3c5070;
-    border-radius: 12px;
-    backdrop-filter: blur(8px);
+    top: 0;
+    background-color: rgba(24, 34, 52, 0.78);
+    border-bottom: 1px solid rgba(213, 184, 147, 0.25);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
     z-index: 100;
+}
+
+.header-inner {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 10px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.utm-logo {
+    height: 44px;
+    width: auto;
+    display: block;
 }
 
 nav {
     display: flex;
     flex-wrap: wrap;
-    gap: 16px;
-    justify-content: center;
+    gap: 20px;
+    justify-content: flex-end;
 }
 
 nav a {
