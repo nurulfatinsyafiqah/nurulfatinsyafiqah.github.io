@@ -624,3 +624,15 @@ footer {
         gap: 12px;
     }
 }
+/* Force clean vertical breathing room between Jump box & Coursework cards */
+#artifacts .tree-nav {
+    display: block !important;
+    margin-bottom: 28px !important;
+    border-radius: 10px !important;
+}
+
+#artifacts .artifact-card {
+    display: block !important;
+    margin-bottom: 20px !important;
+    border-radius: 10px !important;
+}
