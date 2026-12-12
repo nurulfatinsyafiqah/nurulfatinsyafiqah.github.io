@@ -644,25 +644,25 @@ section,
 .artifact-card {
     scroll-margin-top: 90px;
 }
-/* Responsive 16:9 Embedded YouTube Player */
+/* Full-Width Widescreen YouTube Theater Player */
 .video-embed-wrap {
     position: relative;
     width: 100%;
-    padding-bottom: 56.25%; /* 16:9 aspect ratio */
+    padding-bottom: 56.25%; /* 16:9 widescreen aspect ratio */
     height: 0;
     overflow: hidden;
-    border-radius: 10px;
-    border: 1px solid rgba(213, 184, 147, 0.35);
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+    border-radius: 12px;
+    border: 1px solid rgba(213, 184, 147, 0.45);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5), 0 0 18px rgba(213, 184, 147, 0.15);
     background-color: #182234;
-    margin-top: 14px;
+    margin: 20px 0 16px 0;
 }
 
 .video-embed-wrap iframe {
     position: absolute;
     top: 0;
     left: 0;
-    width: 100%;
-    height: 100%;
+    width: 100% !important;
+    height: 100% !important;
     border: 0;
 }
