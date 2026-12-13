@@ -91,12 +91,14 @@
                 </div>
 
                 <!-- Reflection at the Bottom -->
-                <div class="reflection-box">
-                    <h4>Reflection</h4>
-                    <p>
-                        Mapping TikTok’s “For You” feed across all five lifecycle stages made abstract data engineering concepts concrete. Breaking down how high-velocity interactions are ingested, transformed into real-time features, and served within milliseconds—supported by security, data management, and orchestration—sharpened both my architectural thinking and technical storytelling.
-                    </p>
-                </div>
+              <div class="reflection-box">
+    <h4>Reflection &amp; CLO Alignment (CLO2)</h4>
+    <p>
+        <strong>Learning &amp; CLO Evidence:</strong> Mapping TikTok’s “For You” recommendation feed across all five lifecycle stages directly supports <strong>CLO2</strong>, demonstrating how high-velocity user events are ingested, transformed into real-time features, and served within milliseconds under strict security and orchestration undercurrents.<br>
+        <strong>Challenge &amp; Decision:</strong> Our biggest challenge was deciding where data validation and feature deduplication occur in a real-time streaming pipeline without introducing serving latency; we resolved this by separating batch model training from low-latency stream feature stores.<br>
+        <strong>Future Improvement:</strong> If I revised this video, I would include a concrete visual walkthrough showing how a malformed event is caught during ingestion validation before corrupting downstream recommendations.
+    </p>
+</div>
             </article>
         </section>
     </main>
