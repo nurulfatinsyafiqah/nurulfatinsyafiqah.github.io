@@ -752,51 +752,115 @@ section,
     line-height: 1.6;
     margin-bottom: 12px;
 }
-/* Course Learning Summary Cards */
-.summary-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 18px;
+/* Course Learning Summary — Horizontal Snap-Scroll Card Rack */
+.summary-header-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    border-bottom: 1px solid #3a4d6b;
+    padding-bottom: 8px;
+    margin-bottom: 16px;
 }
 
-.summary-card {
-    background: rgba(24, 34, 52, 0.62);
+.summary-header-row h2 {
+    border-bottom: none;
+    padding-bottom: 0;
+    margin-bottom: 0;
+}
+
+.rack-controls {
+    display: flex;
+    gap: 8px;
+}
+
+.rack-btn {
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    background: rgba(31, 44, 67, 0.75);
+    border: 1px solid rgba(213, 184, 147, 0.35);
+    color: #D5B893;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.rack-btn:hover {
+    background: #632024;
+    border-color: #D5B893;
+    color: #eef4fa;
+    transform: translateY(-1px);
+}
+
+.summary-rack {
+    display: flex;
+    gap: 18px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    padding: 6px 4px 16px 4px;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(213, 184, 147, 0.45) rgba(24, 34, 52, 0.4);
+}
+
+.summary-rack::-webkit-scrollbar {
+    height: 6px;
+}
+
+.summary-rack::-webkit-scrollbar-track {
+    background: rgba(24, 34, 52, 0.4);
+    border-radius: 999px;
+}
+
+.summary-rack::-webkit-scrollbar-thumb {
+    background: rgba(213, 184, 147, 0.45);
+    border-radius: 999px;
+}
+
+.rack-card {
+    flex: 0 0 calc(33.333% - 12px); /* Fits 3 cards cleanly side-by-side on desktop */
+    min-width: 260px;
+    scroll-snap-align: start;
+    background: rgba(24, 34, 52, 0.65);
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
     border: 1px solid rgba(213, 184, 147, 0.28);
     border-top: 3px solid #D5B893;
     border-radius: 12px;
-    padding: 20px 22px;
-    transition: transform 0.25s ease, border-color 0.25s ease;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
 }
 
-.summary-card:hover {
-    transform: translateY(-2px);
-    border-color: rgba(213, 184, 147, 0.65);
+.rack-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(213, 184, 147, 0.7);
+    box-shadow: 0 10px 24px rgba(213, 184, 147, 0.14);
 }
 
-.summary-card h4 {
-    color: #D5B893;
-    font-size: 1rem;
-    margin-bottom: 8px;
+.rack-badge {
+    align-self: flex-start;
+    font-size: 0.74rem;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    color: #182234;
+    background: #D5B893;
+    padding: 3px 10px;
+    border-radius: 999px;
 }
 
-.summary-card p {
-    color: rgba(240, 244, 250, 0.9);
-    font-size: 0.92rem;
-    line-height: 1.6;
+.rack-card h4 {
+    color: #eef4fa;
+    font-size: 1.02rem;
     margin: 0;
 }
 
-.summary-card-wide {
-    grid-column: span 2;
-}
-
-@media (max-width: 768px) {
-    .summary-grid {
-        grid-template-columns: 1fr;
-    }
-    .summary-card-wide {
-        grid-column: span 1;
-    }
+.rack-card p {
+    color: rgba(220, 230, 242, 0.9);
+    font-size: 0.88rem;
+    line-height: 1.6;
+    margin: 0;
 }
