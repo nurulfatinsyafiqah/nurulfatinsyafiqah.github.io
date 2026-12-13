@@ -1074,3 +1074,17 @@ section,
     transform: translateY(-2px);
     border-color: #D5B893;
 }
+.upcoming-note {
+    margin-top: 14px;
+    padding: 12px 18px;
+    border-radius: 10px;
+    background: rgba(24, 34, 52, 0.55);
+    border: 1px dashed rgba(213, 184, 147, 0.35);
+    color: #9bb0c7;
+    font-size: 0.86rem;
+    text-align: center;
+}
+
+.upcoming-note strong {
+    color: #D5B893;
+}
