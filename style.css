@@ -923,3 +923,79 @@ section,
         grid-column: span 1;
     }
 }
+/* Sources and Acknowledgements — Compact Tag Rows */
+.ack-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.ack-card {
+    background: rgba(24, 34, 52, 0.65);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(213, 184, 147, 0.28);
+    border-left: 4px solid #632024;
+    border-radius: 12px;
+    padding: 18px 20px;
+    transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.ack-card:hover {
+    transform: translateY(-2px);
+    border-color: rgba(213, 184, 147, 0.65);
+}
+
+.ack-card h4 {
+    color: #D5B893;
+    font-size: 0.98rem;
+    margin-bottom: 12px;
+}
+
+.ack-items {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.ack-row,
+.ack-person {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 0.87rem;
+    line-height: 1.5;
+    color: rgba(235, 240, 248, 0.92);
+}
+
+.ack-tag {
+    flex-shrink: 0;
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: #D5B893;
+    background: rgba(31, 44, 67, 0.9);
+    border: 1px solid rgba(213, 184, 147, 0.35);
+    padding: 2px 8px;
+    border-radius: 6px;
+    margin-top: 2px;
+}
+
+.ack-card-wide {
+    grid-column: span 2;
+}
+
+.ack-people-row {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+}
+
+@media (max-width: 768px) {
+    .ack-grid,
+    .ack-people-row {
+        grid-template-columns: 1fr;
+    }
+    .ack-card-wide {
+        grid-column: span 1;
+    }
+}
