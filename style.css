@@ -941,3 +941,81 @@ section,
         grid-column: span 1;
     }
 }
+/* Coursework Card Thumbnails (GD-style Horizontal Preview Banner) */
+.artifact-card.artifact-has-thumb {
+    display: flex;
+    align-items: stretch;
+    padding: 0;
+    overflow: hidden;
+}
+
+.card-thumb {
+    position: relative;
+    flex: 0 0 230px;
+    min-height: 145px;
+    overflow: hidden;
+    display: block;
+    border-right: 1px solid rgba(213, 184, 147, 0.25);
+}
+
+.card-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.35s ease;
+}
+
+.artifact-card.artifact-has-thumb:hover .card-thumb img {
+    transform: scale(1.07);
+}
+
+.thumb-pill {
+    position: absolute;
+    bottom: 8px;
+    left: 8px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: #eef4fa;
+    background: rgba(18, 26, 41, 0.85);
+    backdrop-filter: blur(6px);
+    border: 1px solid rgba(213, 184, 147, 0.45);
+    padding: 3px 8px;
+    border-radius: 6px;
+}
+
+.card-body {
+    flex: 1;
+    padding: 18px 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.card-body h3 {
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+.card-body .artifact-desc {
+    margin-bottom: 0;
+}
+
+/* Light Mode support for Thumbnail Pill */
+body.light-mode .thumb-pill {
+    background: rgba(255, 255, 255, 0.9);
+    color: #632024;
+    border-color: rgba(99, 32, 36, 0.35);
+}
+
+@media (max-width: 680px) {
+    .artifact-card.artifact-has-thumb {
+        flex-direction: column;
+    }
+    .card-thumb {
+        flex: none;
+        height: 165px;
+        border-right: none;
+        border-bottom: 1px solid rgba(213, 184, 147, 0.25);
+    }
+}
