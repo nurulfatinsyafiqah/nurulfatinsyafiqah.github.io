@@ -1019,3 +1019,28 @@ body.light-mode .thumb-pill {
         border-bottom: 1px solid rgba(213, 184, 147, 0.25);
     }
 }
+/* Core Technical Stack Pills with Icons */
+.tech-stack-icons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tech-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    background-color: #1f2c43;
+    border: 1px solid #3c5070;
+    color: #eef4fa;
+    font-size: 0.82rem;
+    font-weight: 600;
+    padding: 5px 11px;
+    border-radius: 8px;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.tech-pill:hover {
+    transform: translateY(-2px);
+    border-color: #D5B893;
+}
