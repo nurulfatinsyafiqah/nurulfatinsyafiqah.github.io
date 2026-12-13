@@ -213,34 +213,47 @@
                 <p class="artifact-desc" style="margin-bottom: 0;">Video link, storyboard, slides, and explanation of architectural lifecycle decisions.</p>
             </article>
         </section>
-     <!-- Course Learning Summary -->
+   <!-- Course Learning Summary -->
         <section id="summary">
-            <h2>Course Learning Summary</h2>
+            <div class="summary-header-row">
+                <h2>Course Learning Summary</h2>
+                <div class="rack-controls" aria-label="Scroll summary cards">
+                    <button type="button" class="rack-btn" id="rackPrev" aria-label="Previous card">&#8592;</button>
+                    <button type="button" class="rack-btn" id="rackNext" aria-label="Next card">&#8594;</button>
+                </div>
+            </div>
+
             <p class="section-intro">
-                SCST1133 (Data Engineering Ecosystem) introduced the foundational concepts behind modern data systems—bridging classroom fundamentals with practical open-data analysis, industry insights, and collaborative teamwork.
+                SCST1133 (Data Engineering Ecosystem) connected classroom fundamentals with real open-data pipelines, industry perspectives, and team collaboration.
             </p>
 
-            <div class="summary-grid">
-                <div class="summary-card">
-                    <h4>Core Technical Foundations</h4>
+            <div class="summary-rack" id="summaryRack">
+                <!-- Card 1 -->
+                <article class="rack-card">
+                    <span class="rack-badge">01 &bull; Foundations</span>
+                    <h4>Core Technical Baseline</h4>
                     <p>
-                        Gained a clear baseline of how computer systems, data collection methods, and the five-stage Data Engineering Lifecycle (Generation, Storage, Ingestion, Transformation, and Serving) operate together in practice—applied directly through the KKM COVID-19 open data case study and TikTok “For You” pipeline video.
+                        Mastered how computer systems, data collection, and the 5-stage Data Engineering Lifecycle operate together—applied via the KKM COVID-19 open dataset and TikTok “For You” pipeline video.
                     </p>
-                </div>
+                </article>
 
-                <div class="summary-card">
-                    <h4>Industry &amp; Collaborative Practice</h4>
+                <!-- Card 2 -->
+                <article class="rack-card">
+                    <span class="rack-badge">02 &bull; Practice</span>
+                    <h4>Industry &amp; Teamwork</h4>
                     <p>
-                        Learned how technical fundamentals connect to real workplace expectations through the Creative Thinking industry talk, career path discussions, and ongoing group deliverables with <strong>S04-G9 : AI Innovators</strong>—strengthening version control habits on GitHub and team documentation skills.
+                        Connected theory to real workplace expectations through the Creative Thinking industry talk, career discussions, and collaborative GitHub workflows with <strong>S04-G9 : AI Innovators</strong>.
                     </p>
-                </div>
+                </article>
 
-                <div class="summary-card summary-card-wide">
-                    <h4>Overall Course Takeaway</h4>
+                <!-- Card 3 -->
+                <article class="rack-card">
+                    <span class="rack-badge">03 &bull; Big Picture</span>
+                    <h4>Ecosystem Mindset</h4>
                     <p>
-                        Rather than treating programming and databases as isolated tasks, this course established the big-picture context of how data is structured, governed, and delivered reliably—forming a practical starting point for upcoming Design Thinking coursework and more advanced data engineering subjects.
+                        Shifted from viewing coding and databases as isolated tasks to understanding how data is structured, governed, and served reliably across end-to-end systems.
                     </p>
-                </div>
+                </article>
             </div>
         </section>
 
@@ -317,6 +330,15 @@
 
         window.addEventListener('scroll', updateActiveNav);
         window.addEventListener('load', updateActiveNav);
+
+        // Horizontal Card Rack Controls
+        const summaryRack = document.getElementById('summaryRack');
+        document.getElementById('rackPrev')?.addEventListener('click', () => {
+            summaryRack.scrollBy({ left: -310, behavior: 'smooth' });
+        });
+        document.getElementById('rackNext')?.addEventListener('click', () => {
+            summaryRack.scrollBy({ left: 310, behavior: 'smooth' });
+        });
     </script>
    
 </body>
