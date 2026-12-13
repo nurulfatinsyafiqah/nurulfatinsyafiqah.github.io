@@ -752,3 +752,51 @@ section,
     line-height: 1.6;
     margin-bottom: 12px;
 }
+/* Course Learning Summary Cards */
+.summary-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.summary-card {
+    background: rgba(24, 34, 52, 0.62);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(213, 184, 147, 0.28);
+    border-top: 3px solid #D5B893;
+    border-radius: 12px;
+    padding: 20px 22px;
+    transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.summary-card:hover {
+    transform: translateY(-2px);
+    border-color: rgba(213, 184, 147, 0.65);
+}
+
+.summary-card h4 {
+    color: #D5B893;
+    font-size: 1rem;
+    margin-bottom: 8px;
+}
+
+.summary-card p {
+    color: rgba(240, 244, 250, 0.9);
+    font-size: 0.92rem;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.summary-card-wide {
+    grid-column: span 2;
+}
+
+@media (max-width: 768px) {
+    .summary-grid {
+        grid-template-columns: 1fr;
+    }
+    .summary-card-wide {
+        grid-column: span 1;
+    }
+}
